@@ -2,6 +2,10 @@
 
 ## History
 
+### 03.12.2026
+
+* Add a warming levels of 1.7°C and 1.8°C ([#10](https://github.com/mathause/cmip_warming_levels/issues/10) and [#12](https://github.com/mathause/cmip_warming_levels/pull/12)).
+
 ### 11.11.2026
 
 * Add a warming level of 2.5°C.
