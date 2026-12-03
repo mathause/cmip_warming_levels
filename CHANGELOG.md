@@ -2,6 +2,10 @@
 
 ## History
 
+### 11.11.2026
+
+* Add a warming level of 2.5°C.
+
 ### 07.11.2025
 
 * Update the repository with the newest CMIP6 models (AWI-ESM-1-REcoM) and ensemble members for many models ([#8](https://github.com/mathause/cmip_warming_levels/pull/8)).
